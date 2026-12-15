@@ -15,6 +15,24 @@
 			"version": "1.0.0",
 			"source": "local",
 			"path": "skills/tooling"
+		},
+		"claude-mem": {
+			"upstreamTreeSha": "500fd4945c5d8d6feeb02b29f392d2a38d2ea086"
+		},
+		"impeccable": {
+			"upstreamTreeSha": "e6e146d989e73a0b0e65911997a9681ecfbef724"
+		},
+		"mattpocock": {
+			"upstreamTreeSha": "000a50b68627bf98621a31b438ee42a10b996bd8"
+		},
+		"superpowers": {
+			"upstreamTreeSha": "b8e2f53fa53e93aa5e7c6372770a9ad97ec6cf33"
+		},
+		"task-observer": {
+			"upstreamTreeSha": "99101f0372dd69f75b6fafcd2925e182d4420f54"
+		},
+		"bmad": {
+			"upstreamTreeSha": "02dbb487aea6de1e38a0db4e20c4b501a257549b"
 		}
 	},
 	"skills": {
